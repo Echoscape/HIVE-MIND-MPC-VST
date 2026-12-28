@@ -4,8 +4,22 @@ Hive Mind for the Akai MPC standalone (MPC OS), by ECHOSCAPE.
 
 ## Downloads
 
+Version 1.1.0 (latest):
+
+- [`Hive-Mind-1.1.0-MPC-Gen1-arm32.zip`](releases/Hive-Mind-1.1.0-MPC-Gen1-arm32.zip) — 2.8M
+- [`Hive-Mind-1.1.0-MPC-Gen2-arm64.zip`](releases/Hive-Mind-1.1.0-MPC-Gen2-arm64.zip) — 2.8M
+
+Version 1.0.0:
+
 - [`Hive-Mind-1.0.0-MPC-Gen1-arm32.zip`](releases/Hive-Mind-1.0.0-MPC-Gen1-arm32.zip) — 3.0M
 - [`Hive-Mind-1.0.0-MPC-Gen2-arm64.zip`](releases/Hive-Mind-1.0.0-MPC-Gen2-arm64.zip) — 3.0M
+
+## New in 1.1.0
+
+- All eight voices now follow one chord progression in one key, with nine progressions to choose from.
+- Pads stay in key: every C pad is the home chord. Set Pads to Transpose for the old behaviour.
+- Retuned bell and string sounds. Kick, tom, rim and percussion are tuned to the key, and arps play the chord.
+- New CHORDS page: Chords, Chord Length, Pads and a voicing for each voice.
 
 ## Which zip?
 
